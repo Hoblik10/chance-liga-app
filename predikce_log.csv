@@ -207,38 +207,38 @@ klic,zapsano,kolo,datum,domaci,hoste,model,p_domaci,p_remiza,p_hoste,tip,skore,v
 10|AC Sparta Praha|FK Pardubice|poisson,2026-09-18 08:34:11,10,11.10.2026 18:00,AC Sparta Praha,FK Pardubice,poisson,0.705419,0.191646,0.102935,1X (Neprohra domácích),2:0,1
 10|AC Sparta Praha|FK Pardubice|elo,2026-09-18 08:34:11,10,11.10.2026 18:00,AC Sparta Praha,FK Pardubice,elo,0.624056,0.213306,0.162639,1X (Neprohra domácích),2:0,1
 10|AC Sparta Praha|FK Pardubice|ensemble,2026-09-18 08:34:11,10,11.10.2026 18:00,AC Sparta Praha,FK Pardubice,ensemble,0.702125,0.167266,0.130609,1X (Neprohra domácích),2:0,1
-11|SK Slavia Praha|FC Hradec Králové|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,index_sily,0.883061,0.040889,0.07605,12 (Bez remízy),,
-11|SK Slavia Praha|FC Hradec Králové|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,poisson,0.689581,0.212739,0.09768,1X (Neprohra domácích),,
-11|SK Slavia Praha|FC Hradec Králové|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,elo,0.651318,0.199302,0.14938,1X (Neprohra domácích),,
-11|SK Slavia Praha|FC Hradec Králové|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,ensemble,0.755989,0.142535,0.101476,1X (Neprohra domácích),,
-11|FK Mladá Boleslav|FK Teplice|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,index_sily,0.591069,0.198828,0.210103,12 (Bez remízy),,
-11|FK Mladá Boleslav|FK Teplice|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,poisson,0.439545,0.275815,0.28464,12 (Bez remízy),,
-11|FK Mladá Boleslav|FK Teplice|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,elo,0.421498,0.291725,0.286778,1X (Neprohra domácích),,
-11|FK Mladá Boleslav|FK Teplice|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,ensemble,0.494372,0.249553,0.256075,12 (Bez remízy),,
-11|FK Jablonec|FC Viktoria Plzeň|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,index_sily,0.544734,0.222283,0.232983,12 (Bez remízy),,
-11|FK Jablonec|FC Viktoria Plzeň|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,poisson,0.312683,0.274216,0.413101,12 (Bez remízy),,
-11|FK Jablonec|FC Viktoria Plzeň|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,elo,0.35506,0.299953,0.344987,12 (Bez remízy),,
-11|FK Jablonec|FC Viktoria Plzeň|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,ensemble,0.413213,0.26005,0.326737,12 (Bez remízy),,
-11|SK Sigma Olomouc|FC Slovan Liberec|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,index_sily,0.284273,0.260891,0.454836,12 (Bez remízy),,
-11|SK Sigma Olomouc|FC Slovan Liberec|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,poisson,0.330901,0.307602,0.361496,12 (Bez remízy),,
-11|SK Sigma Olomouc|FC Slovan Liberec|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,elo,0.353943,0.299971,0.346085,12 (Bez remízy),,
-11|SK Sigma Olomouc|FC Slovan Liberec|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,ensemble,0.318167,0.287579,0.394254,12 (Bez remízy),,
-11|FC Baník Ostrava|AC Sparta Praha|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,index_sily,0.21135,0.200186,0.588464,12 (Bez remízy),,
-11|FC Baník Ostrava|AC Sparta Praha|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,poisson,0.213348,0.25764,0.529012,02 (Neprohra hostů),,
-11|FC Baník Ostrava|AC Sparta Praha|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,elo,0.225602,0.264665,0.509733,02 (Neprohra hostů),,
-11|FC Baník Ostrava|AC Sparta Praha|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,ensemble,0.215468,0.236894,0.547638,02 (Neprohra hostů),,
-11|1. FC Slovácko|FC Zbrojovka Brno|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,index_sily,0.150032,0.126892,0.723076,12 (Bez remízy),,
-11|1. FC Slovácko|FC Zbrojovka Brno|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,poisson,0.301285,0.300776,0.397939,12 (Bez remízy),,
-11|1. FC Slovácko|FC Zbrojovka Brno|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,elo,0.299871,0.294915,0.405214,12 (Bez remízy),,
-11|1. FC Slovácko|FC Zbrojovka Brno|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,ensemble,0.241959,0.231572,0.526469,12 (Bez remízy),,
-11|FK Pardubice|FC Zlín|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,index_sily,0.710066,0.134115,0.155818,12 (Bez remízy),,
-11|FK Pardubice|FC Zlín|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,poisson,0.454815,0.277842,0.267343,1X (Neprohra domácích),,
-11|FK Pardubice|FC Zlín|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,elo,0.520421,0.260498,0.219081,1X (Neprohra domácích),,
-11|FK Pardubice|FC Zlín|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,ensemble,0.569889,0.217683,0.212428,1X (Neprohra domácích),,
-11|SK Artis Brno|Bohemians Praha 1905|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,index_sily,0.250839,0.238107,0.511055,12 (Bez remízy),,
-11|SK Artis Brno|Bohemians Praha 1905|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,poisson,0.284011,0.314285,0.401704,02 (Neprohra hostů),,
-11|SK Artis Brno|Bohemians Praha 1905|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,elo,0.377245,0.298696,0.324059,12 (Bez remízy),,
-11|SK Artis Brno|Bohemians Praha 1905|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,ensemble,0.293131,0.280886,0.425983,12 (Bez remízy),,
+11|SK Slavia Praha|FC Hradec Králové|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,index_sily,0.883061,0.040889,0.07605,12 (Bez remízy),0:0,0
+11|SK Slavia Praha|FC Hradec Králové|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,poisson,0.689581,0.212739,0.09768,1X (Neprohra domácích),0:0,0
+11|SK Slavia Praha|FC Hradec Králové|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,elo,0.651318,0.199302,0.14938,1X (Neprohra domácích),0:0,0
+11|SK Slavia Praha|FC Hradec Králové|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Slavia Praha,FC Hradec Králové,ensemble,0.755989,0.142535,0.101476,1X (Neprohra domácích),0:0,0
+11|FK Mladá Boleslav|FK Teplice|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,index_sily,0.591069,0.198828,0.210103,12 (Bez remízy),1:0,1
+11|FK Mladá Boleslav|FK Teplice|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,poisson,0.439545,0.275815,0.28464,12 (Bez remízy),1:0,1
+11|FK Mladá Boleslav|FK Teplice|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,elo,0.421498,0.291725,0.286778,1X (Neprohra domácích),1:0,1
+11|FK Mladá Boleslav|FK Teplice|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Mladá Boleslav,FK Teplice,ensemble,0.494372,0.249553,0.256075,12 (Bez remízy),1:0,1
+11|FK Jablonec|FC Viktoria Plzeň|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,index_sily,0.544734,0.222283,0.232983,12 (Bez remízy),2:3,2
+11|FK Jablonec|FC Viktoria Plzeň|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,poisson,0.312683,0.274216,0.413101,12 (Bez remízy),2:3,2
+11|FK Jablonec|FC Viktoria Plzeň|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,elo,0.35506,0.299953,0.344987,12 (Bez remízy),2:3,2
+11|FK Jablonec|FC Viktoria Plzeň|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Jablonec,FC Viktoria Plzeň,ensemble,0.413213,0.26005,0.326737,12 (Bez remízy),2:3,2
+11|SK Sigma Olomouc|FC Slovan Liberec|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,index_sily,0.284273,0.260891,0.454836,12 (Bez remízy),1:0,1
+11|SK Sigma Olomouc|FC Slovan Liberec|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,poisson,0.330901,0.307602,0.361496,12 (Bez remízy),1:0,1
+11|SK Sigma Olomouc|FC Slovan Liberec|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,elo,0.353943,0.299971,0.346085,12 (Bez remízy),1:0,1
+11|SK Sigma Olomouc|FC Slovan Liberec|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Sigma Olomouc,FC Slovan Liberec,ensemble,0.318167,0.287579,0.394254,12 (Bez remízy),1:0,1
+11|FC Baník Ostrava|AC Sparta Praha|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,index_sily,0.21135,0.200186,0.588464,12 (Bez remízy),0:0,0
+11|FC Baník Ostrava|AC Sparta Praha|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,poisson,0.213348,0.25764,0.529012,02 (Neprohra hostů),0:0,0
+11|FC Baník Ostrava|AC Sparta Praha|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,elo,0.225602,0.264665,0.509733,02 (Neprohra hostů),0:0,0
+11|FC Baník Ostrava|AC Sparta Praha|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FC Baník Ostrava,AC Sparta Praha,ensemble,0.215468,0.236894,0.547638,02 (Neprohra hostů),0:0,0
+11|1. FC Slovácko|FC Zbrojovka Brno|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,index_sily,0.150032,0.126892,0.723076,12 (Bez remízy),1:2,2
+11|1. FC Slovácko|FC Zbrojovka Brno|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,poisson,0.301285,0.300776,0.397939,12 (Bez remízy),1:2,2
+11|1. FC Slovácko|FC Zbrojovka Brno|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,elo,0.299871,0.294915,0.405214,12 (Bez remízy),1:2,2
+11|1. FC Slovácko|FC Zbrojovka Brno|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,1. FC Slovácko,FC Zbrojovka Brno,ensemble,0.241959,0.231572,0.526469,12 (Bez remízy),1:2,2
+11|FK Pardubice|FC Zlín|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,index_sily,0.710066,0.134115,0.155818,12 (Bez remízy),3:0,1
+11|FK Pardubice|FC Zlín|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,poisson,0.454815,0.277842,0.267343,1X (Neprohra domácích),3:0,1
+11|FK Pardubice|FC Zlín|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,elo,0.520421,0.260498,0.219081,1X (Neprohra domácích),3:0,1
+11|FK Pardubice|FC Zlín|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,FK Pardubice,FC Zlín,ensemble,0.569889,0.217683,0.212428,1X (Neprohra domácích),3:0,1
+11|SK Artis Brno|Bohemians Praha 1905|index_sily,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,index_sily,0.250839,0.238107,0.511055,12 (Bez remízy),1:2,2
+11|SK Artis Brno|Bohemians Praha 1905|poisson,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,poisson,0.284011,0.314285,0.401704,02 (Neprohra hostů),1:2,2
+11|SK Artis Brno|Bohemians Praha 1905|elo,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,elo,0.377245,0.298696,0.324059,12 (Bez remízy),1:2,2
+11|SK Artis Brno|Bohemians Praha 1905|ensemble,2026-09-25 13:53:23,11,17.10.2026 15:00,SK Artis Brno,Bohemians Praha 1905,ensemble,0.293131,0.280886,0.425983,12 (Bez remízy),1:2,2
 12|FC Zlín|SK Sigma Olomouc|index_sily,2026-10-17 12:53:32,12,24.10.2026 15:00,FC Zlín,SK Sigma Olomouc,index_sily,0.089427,0.054723,0.855849,12 (Bez remízy),1:1,0
 12|FC Zlín|SK Sigma Olomouc|poisson,2026-10-17 12:53:32,12,24.10.2026 15:00,FC Zlín,SK Sigma Olomouc,poisson,0.306502,0.277349,0.416149,12 (Bez remízy),1:1,0
 12|FC Zlín|SK Sigma Olomouc|elo,2026-10-17 12:53:32,12,24.10.2026 15:00,FC Zlín,SK Sigma Olomouc,elo,0.28616,0.291553,0.422288,02 (Neprohra hostů),1:1,0
@@ -271,70 +271,70 @@ klic,zapsano,kolo,datum,domaci,hoste,model,p_domaci,p_remiza,p_hoste,tip,skore,v
 12|FC Viktoria Plzeň|FK Pardubice|poisson,2026-10-17 12:53:32,12,25.10.2026 18:00,FC Viktoria Plzeň,FK Pardubice,poisson,0.679958,0.201983,0.118059,1X (Neprohra domácích),1:2,2
 12|FC Viktoria Plzeň|FK Pardubice|elo,2026-10-17 12:53:32,12,25.10.2026 18:00,FC Viktoria Plzeň,FK Pardubice,elo,0.589482,0.230228,0.18029,1X (Neprohra domácích),1:2,2
 12|FC Viktoria Plzeň|FK Pardubice|ensemble,2026-10-17 12:53:32,12,25.10.2026 18:00,FC Viktoria Plzeň,FK Pardubice,ensemble,0.661347,0.192246,0.146406,1X (Neprohra domácích),1:2,2
-13|FK Jablonec|SK Slavia Praha|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,index_sily,0.182842,0.167383,0.649774,12 (Bez remízy),,
-13|FK Jablonec|SK Slavia Praha|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,poisson,0.176313,0.248523,0.575165,02 (Neprohra hostů),,
-13|FK Jablonec|SK Slavia Praha|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,elo,0.255044,0.280317,0.464639,02 (Neprohra hostů),,
-13|FK Jablonec|SK Slavia Praha|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,ensemble,0.201821,0.237181,0.560998,02 (Neprohra hostů),,
-13|1. FC Slovácko|FK Teplice|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,index_sily,0.193132,0.1796,0.627268,12 (Bez remízy),,
-13|1. FC Slovácko|FK Teplice|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,poisson,0.29006,0.302922,0.407019,02 (Neprohra hostů),,
-13|1. FC Slovácko|FK Teplice|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,elo,0.303526,0.295658,0.400817,12 (Bez remízy),,
-13|1. FC Slovácko|FK Teplice|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,ensemble,0.269094,0.268865,0.46204,12 (Bez remízy),,
-13|FK Pardubice|FC Slovan Liberec|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,index_sily,0.197166,0.184285,0.61855,12 (Bez remízy),,
-13|FK Pardubice|FC Slovan Liberec|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,poisson,0.253066,0.30305,0.443884,02 (Neprohra hostů),,
-13|FK Pardubice|FC Slovan Liberec|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,elo,0.295344,0.293907,0.41075,12 (Bez remízy),,
-13|FK Pardubice|FC Slovan Liberec|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,ensemble,0.251416,0.269602,0.478981,02 (Neprohra hostů),,
-13|SK Artis Brno|FC Zlín|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,index_sily,0.675249,0.153394,0.171357,12 (Bez remízy),,
-13|SK Artis Brno|FC Zlín|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,poisson,0.40995,0.266128,0.323922,12 (Bez remízy),,
-13|SK Artis Brno|FC Zlín|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,elo,0.503131,0.267159,0.229711,1X (Neprohra domácích),,
-13|SK Artis Brno|FC Zlín|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,ensemble,0.506679,0.237317,0.256004,12 (Bez remízy),,
-13|SK Sigma Olomouc|FC Zbrojovka Brno|index_sily,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,index_sily,0.534854,0.227053,0.238093,12 (Bez remízy),,
-13|SK Sigma Olomouc|FC Zbrojovka Brno|poisson,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,poisson,0.352671,0.293928,0.353401,12 (Bez remízy),,
-13|SK Sigma Olomouc|FC Zbrojovka Brno|elo,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,elo,0.410083,0.294032,0.295884,12 (Bez remízy),,
-13|SK Sigma Olomouc|FC Zbrojovka Brno|ensemble,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,ensemble,0.417106,0.276683,0.306211,12 (Bez remízy),,
-13|FK Mladá Boleslav|FC Hradec Králové|index_sily,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,index_sily,0.608723,0.189527,0.20175,12 (Bez remízy),,
-13|FK Mladá Boleslav|FC Hradec Králové|poisson,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,poisson,0.375686,0.302006,0.322308,12 (Bez remízy),,
-13|FK Mladá Boleslav|FC Hradec Králové|elo,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,elo,0.385006,0.297878,0.317116,12 (Bez remízy),,
-13|FK Mladá Boleslav|FC Hradec Králové|ensemble,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,ensemble,0.438708,0.2717,0.289593,12 (Bez remízy),,
-13|FC Baník Ostrava|FC Viktoria Plzeň|index_sily,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,index_sily,0.238822,0.227718,0.53346,12 (Bez remízy),,
-13|FC Baník Ostrava|FC Viktoria Plzeň|poisson,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,poisson,0.266372,0.276023,0.457606,02 (Neprohra hostů),,
-13|FC Baník Ostrava|FC Viktoria Plzeň|elo,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,elo,0.292649,0.293259,0.414092,02 (Neprohra hostů),,
-13|FC Baník Ostrava|FC Viktoria Plzeň|ensemble,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,ensemble,0.267205,0.268759,0.464036,02 (Neprohra hostů),,
-13|Bohemians Praha 1905|AC Sparta Praha|index_sily,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,index_sily,0.347791,0.279574,0.372636,12 (Bez remízy),,
-13|Bohemians Praha 1905|AC Sparta Praha|poisson,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,poisson,0.211095,0.276094,0.512811,02 (Neprohra hostů),,
-13|Bohemians Praha 1905|AC Sparta Praha|elo,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,elo,0.284838,0.291179,0.423982,02 (Neprohra hostů),,
-13|Bohemians Praha 1905|AC Sparta Praha|ensemble,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,ensemble,0.26872,0.281557,0.449723,02 (Neprohra hostů),,
-14|FC Zlín|1. FC Slovácko|index_sily,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,index_sily,0.283358,0.260391,0.456251,12 (Bez remízy),,
-14|FC Zlín|1. FC Slovácko|poisson,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,poisson,0.427673,0.288429,0.283899,1X (Neprohra domácích),,
-14|FC Zlín|1. FC Slovácko|elo,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,elo,0.37251,0.299102,0.328388,12 (Bez remízy),,
-14|FC Zlín|1. FC Slovácko|ensemble,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,ensemble,0.373701,0.284415,0.341884,12 (Bez remízy),,
-14|FC Slovan Liberec|Bohemians Praha 1905|index_sily,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,index_sily,0.535429,0.226778,0.237793,12 (Bez remízy),,
-14|FC Slovan Liberec|Bohemians Praha 1905|poisson,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,poisson,0.492448,0.308715,0.198838,1X (Neprohra domácích),,
-14|FC Slovan Liberec|Bohemians Praha 1905|elo,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,elo,0.48434,0.273891,0.241769,1X (Neprohra domácích),,
-14|FC Slovan Liberec|Bohemians Praha 1905|ensemble,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,ensemble,0.501098,0.277011,0.221891,1X (Neprohra domácích),,
-14|FC Hradec Králové|SK Sigma Olomouc|index_sily,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,index_sily,0.257477,0.243362,0.499161,12 (Bez remízy),,
-14|FC Hradec Králové|SK Sigma Olomouc|poisson,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,poisson,0.414781,0.29992,0.285298,1X (Neprohra domácích),,
-14|FC Hradec Králové|SK Sigma Olomouc|elo,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,elo,0.399503,0.295869,0.304628,12 (Bez remízy),,
-14|FC Hradec Králové|SK Sigma Olomouc|ensemble,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,ensemble,0.369521,0.284084,0.346395,12 (Bez remízy),,
-14|FC Zbrojovka Brno|FC Baník Ostrava|index_sily,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,index_sily,0.711862,0.133119,0.155019,12 (Bez remízy),,
-14|FC Zbrojovka Brno|FC Baník Ostrava|poisson,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,poisson,0.418643,0.292914,0.288443,1X (Neprohra domácích),,
-14|FC Zbrojovka Brno|FC Baník Ostrava|elo,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,elo,0.480013,0.27536,0.244626,1X (Neprohra domácích),,
-14|FC Zbrojovka Brno|FC Baník Ostrava|ensemble,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,ensemble,0.51296,0.246322,0.240718,1X (Neprohra domácích),,
-14|FK Teplice|FK Pardubice|index_sily,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,index_sily,0.523339,0.232484,0.244177,12 (Bez remízy),,
-14|FK Teplice|FK Pardubice|poisson,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,poisson,0.494773,0.284984,0.220242,1X (Neprohra domácích),,
-14|FK Teplice|FK Pardubice|elo,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,elo,0.478694,0.275802,0.245504,1X (Neprohra domácích),,
-14|FK Teplice|FK Pardubice|ensemble,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,ensemble,0.497288,0.268643,0.234069,1X (Neprohra domácích),,
-14|FK Jablonec|FK Mladá Boleslav|index_sily,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,index_sily,0.432877,0.26802,0.299103,12 (Bez remízy),,
-14|FK Jablonec|FK Mladá Boleslav|poisson,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,poisson,0.455864,0.274997,0.269139,1X (Neprohra domácích),,
-14|FK Jablonec|FK Mladá Boleslav|elo,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,elo,0.442055,0.286785,0.27116,1X (Neprohra domácích),,
-14|FK Jablonec|FK Mladá Boleslav|ensemble,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,ensemble,0.445748,0.276761,0.277491,12 (Bez remízy),,
-14|SK Slavia Praha|SK Artis Brno|index_sily,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,index_sily,0.951446,0.010284,0.038269,12 (Bez remízy),,
-14|SK Slavia Praha|SK Artis Brno|poisson,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,poisson,0.837669,0.120012,0.042319,1X (Neprohra domácích),,
-14|SK Slavia Praha|SK Artis Brno|elo,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,elo,0.734426,0.153773,0.111802,1X (Neprohra domácích),,
-14|SK Slavia Praha|SK Artis Brno|ensemble,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,ensemble,0.835824,0.10188,0.062296,1X (Neprohra domácích),,
-14|FC Viktoria Plzeň|AC Sparta Praha|index_sily,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,index_sily,0.230114,0.219525,0.550361,12 (Bez remízy),,
-14|FC Viktoria Plzeň|AC Sparta Praha|poisson,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,poisson,0.36819,0.260463,0.371347,12 (Bez remízy),,
-14|FC Viktoria Plzeň|AC Sparta Praha|elo,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,elo,0.334807,0.299561,0.365632,12 (Bez remízy),,
-14|FC Viktoria Plzeň|AC Sparta Praha|ensemble,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,ensemble,0.32242,0.261717,0.415864,12 (Bez remízy),,
+13|FK Jablonec|SK Slavia Praha|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,index_sily,0.182842,0.167383,0.649774,12 (Bez remízy),0:5,2
+13|FK Jablonec|SK Slavia Praha|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,poisson,0.176313,0.248523,0.575165,02 (Neprohra hostů),0:5,2
+13|FK Jablonec|SK Slavia Praha|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,elo,0.255044,0.280317,0.464639,02 (Neprohra hostů),0:5,2
+13|FK Jablonec|SK Slavia Praha|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Jablonec,SK Slavia Praha,ensemble,0.201821,0.237181,0.560998,02 (Neprohra hostů),0:5,2
+13|1. FC Slovácko|FK Teplice|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,index_sily,0.193132,0.1796,0.627268,12 (Bez remízy),1:3,2
+13|1. FC Slovácko|FK Teplice|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,poisson,0.29006,0.302922,0.407019,02 (Neprohra hostů),1:3,2
+13|1. FC Slovácko|FK Teplice|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,elo,0.303526,0.295658,0.400817,12 (Bez remízy),1:3,2
+13|1. FC Slovácko|FK Teplice|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,1. FC Slovácko,FK Teplice,ensemble,0.269094,0.268865,0.46204,12 (Bez remízy),1:3,2
+13|FK Pardubice|FC Slovan Liberec|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,index_sily,0.197166,0.184285,0.61855,12 (Bez remízy),1:2,2
+13|FK Pardubice|FC Slovan Liberec|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,poisson,0.253066,0.30305,0.443884,02 (Neprohra hostů),1:2,2
+13|FK Pardubice|FC Slovan Liberec|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,elo,0.295344,0.293907,0.41075,12 (Bez remízy),1:2,2
+13|FK Pardubice|FC Slovan Liberec|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,FK Pardubice,FC Slovan Liberec,ensemble,0.251416,0.269602,0.478981,02 (Neprohra hostů),1:2,2
+13|SK Artis Brno|FC Zlín|index_sily,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,index_sily,0.675249,0.153394,0.171357,12 (Bez remízy),2:2,0
+13|SK Artis Brno|FC Zlín|poisson,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,poisson,0.40995,0.266128,0.323922,12 (Bez remízy),2:2,0
+13|SK Artis Brno|FC Zlín|elo,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,elo,0.503131,0.267159,0.229711,1X (Neprohra domácích),2:2,0
+13|SK Artis Brno|FC Zlín|ensemble,2026-10-23 13:42:43,13,31.10.2026 15:00,SK Artis Brno,FC Zlín,ensemble,0.506679,0.237317,0.256004,12 (Bez remízy),2:2,0
+13|SK Sigma Olomouc|FC Zbrojovka Brno|index_sily,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,index_sily,0.534854,0.227053,0.238093,12 (Bez remízy),3:0,1
+13|SK Sigma Olomouc|FC Zbrojovka Brno|poisson,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,poisson,0.352671,0.293928,0.353401,12 (Bez remízy),3:0,1
+13|SK Sigma Olomouc|FC Zbrojovka Brno|elo,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,elo,0.410083,0.294032,0.295884,12 (Bez remízy),3:0,1
+13|SK Sigma Olomouc|FC Zbrojovka Brno|ensemble,2026-10-23 13:42:43,13,31.10.2026 18:00,SK Sigma Olomouc,FC Zbrojovka Brno,ensemble,0.417106,0.276683,0.306211,12 (Bez remízy),3:0,1
+13|FK Mladá Boleslav|FC Hradec Králové|index_sily,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,index_sily,0.608723,0.189527,0.20175,12 (Bez remízy),3:1,1
+13|FK Mladá Boleslav|FC Hradec Králové|poisson,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,poisson,0.375686,0.302006,0.322308,12 (Bez remízy),3:1,1
+13|FK Mladá Boleslav|FC Hradec Králové|elo,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,elo,0.385006,0.297878,0.317116,12 (Bez remízy),3:1,1
+13|FK Mladá Boleslav|FC Hradec Králové|ensemble,2026-10-23 13:42:43,13,01.11.2026 13:00,FK Mladá Boleslav,FC Hradec Králové,ensemble,0.438708,0.2717,0.289593,12 (Bez remízy),3:1,1
+13|FC Baník Ostrava|FC Viktoria Plzeň|index_sily,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,index_sily,0.238822,0.227718,0.53346,12 (Bez remízy),0:4,2
+13|FC Baník Ostrava|FC Viktoria Plzeň|poisson,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,poisson,0.266372,0.276023,0.457606,02 (Neprohra hostů),0:4,2
+13|FC Baník Ostrava|FC Viktoria Plzeň|elo,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,elo,0.292649,0.293259,0.414092,02 (Neprohra hostů),0:4,2
+13|FC Baník Ostrava|FC Viktoria Plzeň|ensemble,2026-10-23 13:42:43,13,01.11.2026 15:00,FC Baník Ostrava,FC Viktoria Plzeň,ensemble,0.267205,0.268759,0.464036,02 (Neprohra hostů),0:4,2
+13|Bohemians Praha 1905|AC Sparta Praha|index_sily,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,index_sily,0.347791,0.279574,0.372636,12 (Bez remízy),0:0,0
+13|Bohemians Praha 1905|AC Sparta Praha|poisson,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,poisson,0.211095,0.276094,0.512811,02 (Neprohra hostů),0:0,0
+13|Bohemians Praha 1905|AC Sparta Praha|elo,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,elo,0.284838,0.291179,0.423982,02 (Neprohra hostů),0:0,0
+13|Bohemians Praha 1905|AC Sparta Praha|ensemble,2026-10-23 13:42:43,13,01.11.2026 18:00,Bohemians Praha 1905,AC Sparta Praha,ensemble,0.26872,0.281557,0.449723,02 (Neprohra hostů),0:0,0
+14|FC Zlín|1. FC Slovácko|index_sily,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,index_sily,0.283358,0.260391,0.456251,12 (Bez remízy),0:1,2
+14|FC Zlín|1. FC Slovácko|poisson,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,poisson,0.427673,0.288429,0.283899,1X (Neprohra domácích),0:1,2
+14|FC Zlín|1. FC Slovácko|elo,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,elo,0.37251,0.299102,0.328388,12 (Bez remízy),0:1,2
+14|FC Zlín|1. FC Slovácko|ensemble,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Zlín,1. FC Slovácko,ensemble,0.373701,0.284415,0.341884,12 (Bez remízy),0:1,2
+14|FC Slovan Liberec|Bohemians Praha 1905|index_sily,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,index_sily,0.535429,0.226778,0.237793,12 (Bez remízy),1:0,1
+14|FC Slovan Liberec|Bohemians Praha 1905|poisson,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,poisson,0.492448,0.308715,0.198838,1X (Neprohra domácích),1:0,1
+14|FC Slovan Liberec|Bohemians Praha 1905|elo,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,elo,0.48434,0.273891,0.241769,1X (Neprohra domácích),1:0,1
+14|FC Slovan Liberec|Bohemians Praha 1905|ensemble,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Slovan Liberec,Bohemians Praha 1905,ensemble,0.501098,0.277011,0.221891,1X (Neprohra domácích),1:0,1
+14|FC Hradec Králové|SK Sigma Olomouc|index_sily,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,index_sily,0.257477,0.243362,0.499161,12 (Bez remízy),5:0,1
+14|FC Hradec Králové|SK Sigma Olomouc|poisson,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,poisson,0.414781,0.29992,0.285298,1X (Neprohra domácích),5:0,1
+14|FC Hradec Králové|SK Sigma Olomouc|elo,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,elo,0.399503,0.295869,0.304628,12 (Bez remízy),5:0,1
+14|FC Hradec Králové|SK Sigma Olomouc|ensemble,2026-10-30 15:11:44,14,07.11.2026 15:00,FC Hradec Králové,SK Sigma Olomouc,ensemble,0.369521,0.284084,0.346395,12 (Bez remízy),5:0,1
+14|FC Zbrojovka Brno|FC Baník Ostrava|index_sily,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,index_sily,0.711862,0.133119,0.155019,12 (Bez remízy),1:3,2
+14|FC Zbrojovka Brno|FC Baník Ostrava|poisson,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,poisson,0.418643,0.292914,0.288443,1X (Neprohra domácích),1:3,2
+14|FC Zbrojovka Brno|FC Baník Ostrava|elo,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,elo,0.480013,0.27536,0.244626,1X (Neprohra domácích),1:3,2
+14|FC Zbrojovka Brno|FC Baník Ostrava|ensemble,2026-10-30 15:11:44,14,07.11.2026 18:00,FC Zbrojovka Brno,FC Baník Ostrava,ensemble,0.51296,0.246322,0.240718,1X (Neprohra domácích),1:3,2
+14|FK Teplice|FK Pardubice|index_sily,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,index_sily,0.523339,0.232484,0.244177,12 (Bez remízy),1:4,2
+14|FK Teplice|FK Pardubice|poisson,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,poisson,0.494773,0.284984,0.220242,1X (Neprohra domácích),1:4,2
+14|FK Teplice|FK Pardubice|elo,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,elo,0.478694,0.275802,0.245504,1X (Neprohra domácích),1:4,2
+14|FK Teplice|FK Pardubice|ensemble,2026-10-30 15:11:44,14,08.11.2026 13:00,FK Teplice,FK Pardubice,ensemble,0.497288,0.268643,0.234069,1X (Neprohra domácích),1:4,2
+14|FK Jablonec|FK Mladá Boleslav|index_sily,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,index_sily,0.432877,0.26802,0.299103,12 (Bez remízy),0:0,0
+14|FK Jablonec|FK Mladá Boleslav|poisson,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,poisson,0.455864,0.274997,0.269139,1X (Neprohra domácích),0:0,0
+14|FK Jablonec|FK Mladá Boleslav|elo,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,elo,0.442055,0.286785,0.27116,1X (Neprohra domácích),0:0,0
+14|FK Jablonec|FK Mladá Boleslav|ensemble,2026-10-30 15:11:44,14,08.11.2026 15:00,FK Jablonec,FK Mladá Boleslav,ensemble,0.445748,0.276761,0.277491,12 (Bez remízy),0:0,0
+14|SK Slavia Praha|SK Artis Brno|index_sily,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,index_sily,0.951446,0.010284,0.038269,12 (Bez remízy),4:1,1
+14|SK Slavia Praha|SK Artis Brno|poisson,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,poisson,0.837669,0.120012,0.042319,1X (Neprohra domácích),4:1,1
+14|SK Slavia Praha|SK Artis Brno|elo,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,elo,0.734426,0.153773,0.111802,1X (Neprohra domácích),4:1,1
+14|SK Slavia Praha|SK Artis Brno|ensemble,2026-10-30 15:11:44,14,08.11.2026 15:00,SK Slavia Praha,SK Artis Brno,ensemble,0.835824,0.10188,0.062296,1X (Neprohra domácích),4:1,1
+14|FC Viktoria Plzeň|AC Sparta Praha|index_sily,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,index_sily,0.230114,0.219525,0.550361,12 (Bez remízy),1:1,0
+14|FC Viktoria Plzeň|AC Sparta Praha|poisson,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,poisson,0.36819,0.260463,0.371347,12 (Bez remízy),1:1,0
+14|FC Viktoria Plzeň|AC Sparta Praha|elo,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,elo,0.334807,0.299561,0.365632,12 (Bez remízy),1:1,0
+14|FC Viktoria Plzeň|AC Sparta Praha|ensemble,2026-10-30 15:11:44,14,08.11.2026 18:00,FC Viktoria Plzeň,AC Sparta Praha,ensemble,0.32242,0.261717,0.415864,12 (Bez remízy),1:1,0
 15|FK Mladá Boleslav|FC Zlín|index_sily,2026-11-06 16:07:21,15,21.11.2026 15:00,FK Mladá Boleslav,FC Zlín,index_sily,0.943995,0.013137,0.042868,12 (Bez remízy),,
 15|FK Mladá Boleslav|FC Zlín|poisson,2026-11-06 16:07:21,15,21.11.2026 15:00,FK Mladá Boleslav,FC Zlín,poisson,0.589685,0.228595,0.18172,1X (Neprohra domácích),,
 15|FK Mladá Boleslav|FC Zlín|elo,2026-11-06 16:07:21,15,21.11.2026 15:00,FK Mladá Boleslav,FC Zlín,elo,0.604569,0.222968,0.172463,1X (Neprohra domácích),,
